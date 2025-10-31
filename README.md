@@ -1,0 +1,2 @@
+# NLP-Model-Compression-Study-MetricBERT-Distillation-to-DistilBERT-
+🚀 NLP Model Compression: MetricBERT Distillation to DistilBERT  This repository details a Knowledge Distillation study comparing the large MetricBERT (Teacher) model against the compressed DistilBERT (Student).  Goal: To quantify the trade-off between performance (Accuracy, F1 Score) and resource efficiency (Model Size, Latency) achieved.
